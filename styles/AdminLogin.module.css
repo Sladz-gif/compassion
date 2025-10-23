@@ -1,0 +1,43 @@
+.banner {
+    color: #8a6b00;
+    background: #fff7d6;
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.form {
+    max-width: 420px;
+    display: grid;
+    gap: 10px;
+    margin: 12px 0 24px;
+}
+
+.block {
+    display: grid;
+    gap: 6px;
+}
+
+.block input {
+    border: 1px solid #d7e1f0;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.loginBtn {
+    background: var(--color-primary);
+    color: white;
+    border: 0;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.error {
+    color: #9a1b1b;
+    background: #ffe5e5;
+    padding: 8px 12px;
+    border-radius: 8px;
+}

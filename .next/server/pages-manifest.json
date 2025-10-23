@@ -1,0 +1,13 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/admin/dashboard": "pages/admin/dashboard.js",
+  "/admin/kanban": "pages/admin/kanban.js",
+  "/admin/donations": "pages/admin/donations.js",
+  "/admin/settings": "pages/admin/settings.js",
+  "/contact": "pages/contact.js",
+  "/programs": "pages/programs.js",
+  "/donate": "pages/donate.js",
+  "/": "pages/index.js"
+}

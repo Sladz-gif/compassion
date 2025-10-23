@@ -1,0 +1,156 @@
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin: 12px 0 24px;
+    min-width: 0;
+}
+
+@media (min-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.card {
+    background: white;
+    border: 1px solid #eef2f7;
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: var(--shadow-sm);
+}
+
+.block {
+    display: grid;
+    gap: 6px;
+    margin: 8px 0;
+}
+
+.block input,
+.block select {
+    border: 1px solid #d7e1f0;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+@media (max-width: 480px) {
+    .row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.amounts {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.amount,
+.amountSelected {
+    border: 1px solid #d7e1f0;
+    background: #fff;
+    padding: 8px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+.amountSelected {
+    background: var(--color-soft-blue);
+    border-color: var(--color-primary);
+}
+
+.custom {
+    width: 120px;
+    max-width: 40%;
+}
+
+.toggle {
+    display: inline-flex;
+    gap: 6px;
+    background: #f1f6ff;
+    border-radius: 999px;
+    padding: 4px;
+    margin: 8px 0;
+}
+
+.toggle button {
+    border: 0;
+    background: transparent;
+    padding: 8px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.tSelected {
+    background: white !important;
+    box-shadow: var(--shadow-sm);
+}
+
+.paymentStub {
+    margin: 8px 0;
+}
+
+.primaryBtn {
+    background: var(--color-primary);
+    color: white;
+    border: 0;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.secondaryBtn {
+    background: var(--color-soft-blue);
+    color: var(--color-dark);
+    border: 1px solid #cfe3ff;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.steps {
+    margin: 8px 0 12px;
+}
+
+.receipt {
+    display: grid;
+    gap: 6px;
+}
+
+.methodToggle {
+    display: inline-flex;
+    gap: 6px;
+    background: #f1f6ff;
+    border-radius: 999px;
+    padding: 4px;
+    margin: 8px 0;
+    flex-wrap: wrap;
+}
+
+.pillBtn {
+    border: 0;
+    background: transparent;
+    padding: 8px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.pillActive {
+    background: white;
+    box-shadow: var(--shadow-sm);
+}
+
+.helpText {
+    color: var(--color-muted);
+    font-size: 12px;
+    margin: 6px 0 0;
+}

@@ -1,0 +1,157 @@
+.board {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.column {
+    min-width: 280px;
+    background: #f7fbff;
+    border: 1px solid #e2ecfb;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.colHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    border-bottom: 1px solid #e2ecfb;
+}
+
+.add {
+    background: var(--color-primary);
+    color: white;
+    border: 0;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.droppable {
+    padding: 10px;
+    display: grid;
+    gap: 10px;
+}
+
+.dragOver {
+    background: #eaf4ff;
+    transition: background 120ms ease;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e2ecfb;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 120ms ease, transform 120ms ease;
+    min-width: 0;
+}
+
+.dragging {
+    box-shadow: var(--shadow-md);
+    transform: rotate(-1deg);
+}
+
+.cardRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.actions {
+    display: inline-flex;
+    gap: 6px;
+}
+
+.actions button {
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 6px;
+}
+
+.actions button:hover {
+    background: var(--color-soft-blue);
+}
+
+.meta {
+    display: flex;
+    gap: 6px;
+    margin-top: 6px;
+    align-items: center;
+}
+
+.tag {
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+}
+
+.low {
+    background: #eaf7ea;
+    color: #175f1a;
+}
+
+.med {
+    background: #fff7d6;
+    color: #7a5b00;
+}
+
+.high {
+    background: #ffe5e5;
+    color: #9a1b1b;
+}
+
+.assignee {
+    margin-left: auto;
+    color: var(--color-muted);
+    font-size: 12px;
+}
+
+.desc {
+    color: var(--color-muted);
+    margin-top: 6px;
+    overflow-wrap: anywhere;
+}
+
+.formGrid {
+    display: grid;
+    gap: 10px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.block {
+    display: grid;
+    gap: 6px;
+}
+
+.block input,
+.block textarea,
+.block select {
+    border: 1px solid #d7e1f0;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.primary {
+    background: var(--color-primary);
+    color: white;
+    border: 0;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}

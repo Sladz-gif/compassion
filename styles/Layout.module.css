@@ -1,0 +1,175 @@
+.shell {}
+
+.header {
+    background: var(--color-white);
+    border-bottom: 1px solid #eef2f7;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.navBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 0;
+    min-width: 0;
+}
+
+.logo {
+    font-weight: 800;
+    color: var(--color-primary);
+    letter-spacing: 0.3px;
+}
+
+.nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* Mobile menu */
+.hamburger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #d7e1f0;
+    background: #fff;
+    color: var(--color-dark);
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hamburgerBars {
+    position: relative;
+    width: 16px;
+    height: 2px;
+    background: currentColor;
+}
+
+.hamburgerBars::before,
+.hamburgerBars::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 16px;
+    height: 2px;
+    background: currentColor;
+}
+
+.hamburgerBars::before {
+    top: -5px;
+}
+
+.hamburgerBars::after {
+    top: 5px;
+}
+
+@media (min-width: 860px) {
+    .hamburger {
+        display: none;
+    }
+}
+
+/* Collapsible nav */
+.nav {
+    align-items: center;
+    min-width: 0;
+}
+
+.navOpen {
+    display: flex;
+}
+
+@media (max-width: 859px) {
+    .nav {
+        position: absolute;
+        right: 16px;
+        left: 16px;
+        top: 58px;
+        background: #fff;
+        border: 1px solid #eef2f7;
+        box-shadow: var(--shadow-md);
+        border-radius: 10px;
+        padding: 10px;
+        display: none;
+        flex-direction: column;
+        gap: 8px;
+        z-index: 30;
+    }
+
+    /* Ensure open state overrides hidden */
+    .nav.navOpen {
+        display: flex;
+    }
+
+    .nav a {
+        width: 100%;
+        padding: 10px 12px;
+    }
+}
+
+.nav a {
+    color: var(--color-dark);
+    padding: 8px 10px;
+    border-radius: 8px;
+}
+
+.nav a:hover,
+.nav a:focus {
+    background: var(--color-soft-blue);
+}
+
+.adminLink {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.main {
+    min-height: 60vh;
+}
+
+.footer {
+    background: var(--color-soft-blue);
+    padding: 40px 0;
+    margin-top: 64px;
+}
+
+.footerGrid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+    .footerGrid {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+}
+
+.logoFoot {
+    font-weight: 800;
+    color: var(--color-primary);
+    margin-bottom: 8px;
+}
+
+.socials {
+    display: flex;
+    gap: 12px;
+}
+
+.socials a {
+    background: var(--color-white);
+    padding: 6px 10px;
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+}
+
+.copy {
+    margin-top: 16px;
+    color: var(--color-muted);
+    font-size: 14px;
+    text-align: center;
+}

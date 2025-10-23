@@ -1,0 +1,20 @@
+.wrap {
+    position: relative;
+    display: inline-flex;
+}
+
+.tip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: #0b2b3a;
+    color: white;
+    font-size: 12px;
+    padding: 6px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+    box-shadow: var(--shadow-sm);
+}
+
+

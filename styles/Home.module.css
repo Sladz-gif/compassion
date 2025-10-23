@@ -1,0 +1,161 @@
+.hero {
+    position: relative;
+    display: grid;
+    min-height: 62vh;
+    background: #000;
+    color: white;
+}
+
+.heroImgWrap {
+    position: absolute;
+    inset: 0;
+}
+
+.heroImg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+
+.heroContent {
+    position: relative;
+    z-index: 1;
+    padding: 60px 16px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.heroActions {
+    display: inline-flex;
+    gap: 12px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.primaryBtn {
+    background: var(--color-primary);
+    color: white;
+    padding: 10px 16px;
+    border-radius: 10px;
+}
+
+.secondaryBtn {
+    background: rgba(234, 244, 255, 0.9);
+    color: #0B2B3A;
+    padding: 10px 16px;
+    border-radius: 10px;
+}
+
+.sectionHead {
+    text-align: center;
+    padding: 32px 0;
+}
+
+.programs {
+    padding: 16px 0 34px;
+}
+
+.gridCards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+@media (min-width: 720px) {
+    .gridCards {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.card {
+    background: white;
+    border: 1px solid #eef2f7;
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: var(--shadow-sm);
+    transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.readMore {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.impact {
+    background: var(--color-soft-blue);
+    padding: 24px 0;
+}
+
+.counters {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+@media (min-width: 720px) {
+    .counters {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.counterBox {
+    background: white;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.counterVal {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--color-primary);
+}
+
+.counterLabel {
+    color: var(--color-muted);
+}
+
+.stories {
+    padding: 28px 0 48px;
+}
+
+.gridStories {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+@media (min-width: 720px) {
+    .gridStories {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.storyCard {
+    border: 1px solid #eef2f7;
+    border-radius: 12px;
+    padding: 12px;
+    background: white;
+    box-shadow: var(--shadow-sm);
+}
+
+.storyImgWrap {
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.storyImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
